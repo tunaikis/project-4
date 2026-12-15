@@ -93,8 +93,6 @@ This project is the joint work of a team of 5:
 - [@elzixq](https://github.com/elzixq)
 - [@celiknehir](https://github.com/celiknehir)
 
-Because we worked on the same computer, we uploaded all files to GitHub from one account, in a
-single upload. For this reason, the commit history does not show individual contributions. See
-[contributions/](contributions/) for who did what.
+To ensure a smooth build across interdependent files, the project was uploaded from a single computer. Please check contributions/ for individual contributions.
 
 Data: The Metropolitan Museum of Art Open Access, CC0.
