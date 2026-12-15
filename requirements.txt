@@ -1,0 +1,10 @@
+# Python 3.11+
+# Veritabanı için standart kütüphanedeki sqlite3 kullanılır (ek paket gerekmez).
+pandas>=3.0
+numpy>=2.0
+pyarrow>=18.0
+requests>=2.32
+streamlit>=1.40
+plotly>=6.0
+python-dotenv>=1.0
+pytest>=8.0

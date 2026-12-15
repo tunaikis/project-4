@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f6f6"
+textColor = "#191919"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# "Deploy" düğmesini ve geliştirici menüsünü gizler
+toolbarMode = "minimal"

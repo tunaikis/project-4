@@ -1,0 +1,38 @@
+# Veri (src/download.py ve pipeline tarafından yeniden üretilir)
+data/raw/
+data/processed/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Kişisel çalışma notları ve araç ayarları
+CLAUDE.MD
+CLAUDE.md
+.claude/
+
+# Geçici dosyalar
+*.log
+*.tmp
+~$*
